@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "1xrANVppQt8yXNYPJnxc1YbVhrLuyYzrVnJuJEeHu0Y=",
+  "Source": "MiniECommerceApi",
+  "BasePath": "_content/MiniECommerceApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
